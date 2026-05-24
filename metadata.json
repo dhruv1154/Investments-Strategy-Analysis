@@ -1,0 +1,6 @@
+{
+  "name": "Investment Strategy Backtesting Framework",
+  "description": "A professional platform for daily backtesting of Simple Moving Average (SMA) Crossover strategies on NSE stocks vs Nifty 50, featuring interactive price chart overlays, key risk-adjusted metrics (CAGR, Sharpe, Max Drawdown), transaction cost drag calculations, and an AI Investment Committee Review Memo generator powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
